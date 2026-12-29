@@ -1,0 +1,3 @@
+b25bd6b67758b230809d2a5e9f05ce263e6432fc3f0092d879ca3e08f8194132  Freddy-Stream-Deck-Layouts-Testing.zip
+7383eabc027276f5ea79e4a6bbbed3a5a077ae8e239ed4c8f93d5c8c9714932d  Freddy-Stream-Deck-Source-Testing.zip
+a07048366443c7729afa7703a1e70878600d6265ac990309ea9400f5281f698d  Freddy-Stream-Studio-Stream-Deck-Testing.streamDeckPlugin
