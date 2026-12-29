@@ -1,0 +1,295 @@
+{
+  "format": "Freddy layout recipe v1 \u2014 not an Elgato import file",
+  "model": "Stream Deck Plus XL 36 + 6 dials",
+  "keys": {
+    "columns": 6,
+    "rows": 6,
+    "rowMajor": [
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "aux"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "stream_mix"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "aux"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "stream_mix"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "personal",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "personal",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "personal",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "personal",
+        "settings": {
+          "channel": "aux"
+        }
+      },
+      {
+        "action": "personal",
+        "settings": {
+          "channel": "stream_mix"
+        }
+      },
+      {
+        "action": "personal",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "game",
+          "direction": "down",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "game",
+          "direction": "up",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "chat",
+          "direction": "down",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "chat",
+          "direction": "up",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "media",
+          "direction": "down",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "media",
+          "direction": "up",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "aux",
+          "direction": "down",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "aux",
+          "direction": "up",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "stream_mix",
+          "direction": "down",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "stream_mix",
+          "direction": "up",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "mic",
+          "direction": "down",
+          "step": 5
+        }
+      },
+      {
+        "action": "gain",
+        "settings": {
+          "channel": "mic",
+          "direction": "up",
+          "step": 5
+        }
+      },
+      {
+        "action": "monitor",
+        "settings": {
+          "target": "headphones"
+        }
+      },
+      {
+        "action": "monitor",
+        "settings": {
+          "target": "speakers"
+        }
+      },
+      {
+        "action": "sound",
+        "settings": {
+          "slot": 1
+        }
+      },
+      {
+        "action": "sound",
+        "settings": {
+          "slot": 2
+        }
+      },
+      {
+        "action": "sound",
+        "settings": {
+          "slot": 3
+        }
+      },
+      {
+        "action": "sound",
+        "settings": {
+          "slot": 4
+        }
+      }
+    ]
+  },
+  "dials": [
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "game",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "chat",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "media",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "aux",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "stream_mix",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "mic",
+        "step": 2
+      }
+    }
+  ],
+  "instructions": "Create a profile in Stream Deck, drag Freddy action names from the Freddy Stream Studio category, configure settings per cell. Native profile import/export requires the Stream Deck app."
+}

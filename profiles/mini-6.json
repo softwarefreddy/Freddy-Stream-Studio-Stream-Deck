@@ -1,0 +1,48 @@
+{
+  "format": "Freddy layout recipe v1 \u2014 not an Elgato import file",
+  "model": "Mini 6",
+  "keys": {
+    "columns": 3,
+    "rows": 2,
+    "rowMajor": [
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "aux"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "stream_mix"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "mic"
+        }
+      }
+    ]
+  },
+  "dials": [],
+  "instructions": "Create a profile in Stream Deck, drag Freddy action names from the Freddy Stream Studio category, configure settings per cell. Native profile import/export requires the Stream Deck app."
+}

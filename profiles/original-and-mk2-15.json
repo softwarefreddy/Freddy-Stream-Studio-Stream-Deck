@@ -1,0 +1,102 @@
+{
+  "format": "Freddy layout recipe v1 \u2014 not an Elgato import file",
+  "model": "Original and MK.2 15",
+  "keys": {
+    "columns": 5,
+    "rows": 3,
+    "rowMajor": [
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "aux"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "stream_mix"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "aux"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "stream_mix"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "monitor",
+        "settings": {
+          "target": "headphones"
+        }
+      },
+      {
+        "action": "monitor",
+        "settings": {
+          "target": "speakers"
+        }
+      },
+      {
+        "action": "sound",
+        "settings": {
+          "slot": 1
+        }
+      }
+    ]
+  },
+  "dials": [],
+  "instructions": "Create a profile in Stream Deck, drag Freddy action names from the Freddy Stream Studio category, configure settings per cell. Native profile import/export requires the Stream Deck app."
+}

@@ -1,0 +1,30 @@
+{
+  "format": "Freddy layout recipe v1 \u2014 not an Elgato import file",
+  "model": "Stream Deck Pedal 3",
+  "keys": {
+    "columns": 3,
+    "rows": 1,
+    "rowMajor": [
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "sound",
+        "settings": {
+          "slot": 1
+        }
+      }
+    ]
+  },
+  "dials": [],
+  "instructions": "Create a profile in Stream Deck, drag Freddy action names from the Freddy Stream Studio category, configure settings per cell. Native profile import/export requires the Stream Deck app."
+}

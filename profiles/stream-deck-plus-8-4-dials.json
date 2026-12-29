@@ -1,0 +1,89 @@
+{
+  "format": "Freddy layout recipe v1 \u2014 not an Elgato import file",
+  "model": "Stream Deck Plus 8 + 4 dials",
+  "keys": {
+    "columns": 4,
+    "rows": 2,
+    "rowMajor": [
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "chat"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "mute",
+        "settings": {
+          "channel": "game"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "mic"
+        }
+      },
+      {
+        "action": "stream",
+        "settings": {
+          "channel": "media"
+        }
+      },
+      {
+        "action": "monitor",
+        "settings": {
+          "target": "headphones"
+        }
+      },
+      {
+        "action": "monitor",
+        "settings": {
+          "target": "speakers"
+        }
+      }
+    ]
+  },
+  "dials": [
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "mic",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "chat",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "media",
+        "step": 2
+      }
+    },
+    {
+      "action": "dial",
+      "settings": {
+        "channel": "game",
+        "step": 2
+      }
+    }
+  ],
+  "instructions": "Create a profile in Stream Deck, drag Freddy action names from the Freddy Stream Studio category, configure settings per cell. Native profile import/export requires the Stream Deck app."
+}
